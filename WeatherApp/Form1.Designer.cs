@@ -34,7 +34,7 @@
             lblTemperature = new Label();
             btnGetWeather = new Button();
             cboLanguage = new ComboBox();
-            lblHumadity = new Label();
+            lblHumidity = new Label();
             lblPressure = new Label();
             lblCountry = new Label();
             SuspendLayout();
@@ -92,14 +92,14 @@
             cboLanguage.TabIndex = 5;
             cboLanguage.Text = "Language";
             // 
-            // lblHumadity
+            // lblHumidity
             // 
-            lblHumadity.AutoSize = true;
-            lblHumadity.Location = new Point(233, 90);
-            lblHumadity.Name = "lblHumadity";
-            lblHumadity.Size = new Size(74, 20);
-            lblHumadity.TabIndex = 6;
-            lblHumadity.Text = "Humadity";
+            lblHumidity.AutoSize = true;
+            lblHumidity.Location = new Point(233, 90);
+            lblHumidity.Name = "lblHumidity";
+            lblHumidity.Size = new Size(74, 20);
+            lblHumidity.TabIndex = 6;
+            lblHumidity.Text = "Humidity";
             // 
             // lblPressure
             // 
@@ -127,7 +127,7 @@
             ClientSize = new Size(368, 222);
             Controls.Add(lblCountry);
             Controls.Add(lblPressure);
-            Controls.Add(lblHumadity);
+            Controls.Add(lblHumidity);
             Controls.Add(cboLanguage);
             Controls.Add(btnGetWeather);
             Controls.Add(lblTemperature);
@@ -148,7 +148,7 @@
         private Label lblTemperature;
         private Button btnGetWeather;
         private ComboBox cboLanguage;
-        private Label lblHumadity;
+        private Label lblHumidity;
         private Label lblPressure;
         private Label lblCountry;
     }
